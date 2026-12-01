@@ -23,11 +23,11 @@ Wifeframe of the website:
 
 ## **Weblinks**
 
-Published application:  
+Published application: https://emmahelenax.github.io/webdevelopment1_project3/
 
-Github repository: 
+Github repository: https://github.com/emmahelenax/webdevelopment1_project3
 
-Project video presentation: 
+Project video presentation: https://video.laurea.fi/media/Botha-Sola_project3_presentation/0_jbqwboo8
 
 
 ## **About the Application**
@@ -43,6 +43,7 @@ After the information about the characters, the user is able to see a pie chart 
 - API from https://the-one-api.dev/
 - Chart.js for the pie chart
 - Unsplash for the photo
+- Copilot AI
 
 ## **Running the Application Locally**
 
@@ -52,6 +53,9 @@ After the information about the characters, the user is able to see a pie chart 
 
 ## **Screenshot of Page**
 
+<img width="1885" height="741" alt="webpage_1" src="https://github.com/user-attachments/assets/985a9174-3858-4626-9740-9fc276bc201c" />
+
+<img width="1808" height="568" alt="webpage_2" src="https://github.com/user-attachments/assets/c138424e-a991-4fd7-a521-989aa9f40112" />
 
 
 ## **Known Issues and Limitations**
@@ -60,9 +64,7 @@ No known issues. Limitations for now were the simplicity of the page because of 
 
 ## **Self Assessment**
 
-For a completely new subject and new type of programming, I think it fits what was expected. It looks visually pleasing and is easy to use. For me JavaScript is still challenging, and requires more practice. I want to learn more, but this is proving to be more challenging than I thought. I still think this area of programming is fun and I am interested in it, so I just want to practice more. I like that I can be creative and choose subjects that interest me in these projects.
-
-I think I would give myself an 5/10, because I think it checks the required boxes, but there is nothing too elaborate on the site and it is quite simple. I would have also liked to not rely so much on AI and do more myself, but my skills are just not there yet. 
+I am really fascinated how much you can do with web development tools and how creative things can be done. I think it is useful that there are libraries and tools that we can use. I liked this project. I would give myself a 6/10, because I still have a lot to learn and a way to go. My application meets the requirements but is again quite simple. 
 
 
 ## **Sources and Acknowledgements**
@@ -71,7 +73,7 @@ The API was found from https://the-one-api.dev/
 
 Fonts were found from: https://fonts.google.com/
 
-Microsoft's Copilot AI was used to get help with the functionality and to get the JavaScript code to know how to program the application as needed in the assignment. Copilot was also asked if the application works and meets requirements of the assignment. 
+Microsoft's Copilot AI was used to get help with the functionality and to get the JavaScript code to know how to program the application as needed in the assignment. Copilot was also asked if the application works and meets requirements of the assignment. It also helped through error situations. 
 
 Pinterest was used to find a color palette.
 
