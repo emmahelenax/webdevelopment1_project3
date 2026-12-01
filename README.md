@@ -17,6 +17,7 @@ This project was done by Emma Botha-Sola. My application is a website where the 
 
 Wifeframe of the website:
 
+<img width="1227" height="670" alt="the_wireframe" src="https://github.com/user-attachments/assets/443f5b5d-9e30-4df5-847b-a9556e24293a" />
 
 
 
