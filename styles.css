@@ -1,0 +1,82 @@
+h1 {
+    font-family:"Petit Formal Script", sans-serif;
+    font-size: 58px;
+    margin-top: 50px;
+    color: #232927;
+    background-color: #917c5d;
+}
+
+h2 {
+    font-family:"Petit Formal Script", sans-serif;
+    font-size: 40px;
+    margin-top: 50px;
+    color: #232927;
+}
+
+body {
+    text-align: center;
+    font-family: "Noto Serif", sans-serif;
+    line-height: 1.6;
+    color: black;
+    background-color:#eeece9;
+    background-repeat: repeat;
+    margin-top: 80px;
+}
+
+
+/*Styling the dropdown menu*/
+
+.dropdown-section {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.dropdown-section label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+#characterSelect {
+    color: white;
+    background-color: #2f1c1e;
+    font-size: 20px;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/*Styling the image*/
+
+.character-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.main-picture img {
+    width: 500px;
+    height: auto;
+    border-radius: 10px;
+}
+
+#result {
+    max-width: 400px;
+    text-align: left;
+}
+
+/*Styling the chart*/
+
+.chart-container {
+    max-width: 800px;
+    margin: 50px auto;
+    text-align: center;
+}
+
+#raceChart {
+    max-height: 400px;
+}
